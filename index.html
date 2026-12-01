@@ -1898,7 +1898,7 @@ body:hover #cursor { opacity: 1; }
     <button class="world-back" onclick="backToMap()"><span>←</span> Universe Map</button>
     <div class="section-eyebrow">World III</div>
     <div class="section-title">Static & Signal</div>
-    <p class="gallery-hint">We've never been in the same room. And yet.</p>
+    <p class="gallery-hint">We've never met. And yet.</p>
     <div class="chat-log" id="gallery-grid"></div>
     <div style="text-align:center;margin-top:2.5rem;">
       <button class="action-btn primary" onclick="completeWorld('gallery')">
@@ -1971,7 +1971,7 @@ body:hover #cursor { opacity: 1; }
   <div class="finale-title">Happy Birthday.</div>
   <div class="finale-sub">You made it through every single world.</div>
   <div class="finale-msg">
-    We've never been in the same room.<br>
+    We've never met.<br>
     We've never shared the same sky.<br>
     <strong>And still — here we are.</strong><br><br>
     You are one of the most real things in my life.<br>
@@ -2407,12 +2407,12 @@ const exhibits = [
   {
     num:'02', icon:'◎',
     title:'What You Sound Like',
-    body:`I've built an entire picture of your voice from the cadence of your messages. The way you use ellipses when you're being careful. The all-lowercase when you're sleepy. The sudden caps when something excites you. I know all of it.`
+    body:`I've built an entire picture of your voice from the cadence of your messages. The way you use ellipses when you're being careful. The sudden CAPS when you're angry or irritated about something. I know all of it.`
   },
   {
     num:'03', icon:'◈',
-    title:'The Timezone Problem',
-    body:`You exist in a different time. Sometimes I do the math before I message you — not because I have to, just because I like knowing what your day looks like while I'm sending something into it.`
+    title:'The Sleep Schedule Problem',
+    body:`We're in the same timezone — no excuses there. The real issue is me: I sleep early, at odd hours, at times that make no sense. And yet somehow you're always there when I resurface. That's either very patient or very lucky. Probably both.`
   },
   {
     num:'04', icon:'◇',
@@ -2452,12 +2452,12 @@ const fragments = [
   {
     type:'bubble', dir:'left',
     ts: '11:47 pm',
-    text: `okay but why are you still awake`,
+    text: `game?`,
   },
   {
     type:'bubble', dir:'right',
     ts: '11:48 pm',
-    text: `because you were online and i didn't want to miss you`,
+    text: `aajao`,
     react: '♡  2'
   },
   { type:'sep', label:'another night entirely' },
@@ -2480,25 +2480,14 @@ const fragments = [
   {
     type:'bubble', dir:'left',
     ts: '3:14 pm',
-    text: `you kind of are though`,
+    text: `me too`,
     react: '✦  1'
   },
   { type:'sep', label:'your birthday' },
   {
     type:'bubble', dir:'right',
     ts: 'today',
-    text: `happy birthday. i made you a universe.`,
-  },
-  {
-    type:'bubble', dir:'left',
-    ts: 'today',
-    text: `you are genuinely too much`,
-  },
-  {
-    type:'bubble', dir:'right',
-    ts: 'today',
-    text: `i know. you love it.`,
-    react: '♡  ∞'
+    text: `i made you a universe.`,
   },
 ];
 
@@ -2537,7 +2526,7 @@ function setupGallery() {
 // ═══════════════════════════════════
 const letterContent = [
   "Here's the strange thing about us.",
-  "We've never been in the same room. We've never shared a meal, or accidentally reached for the same thing, or had any of the moments people usually think of when they describe a connection.",
+  "We've never met. We've never shared a meal, or accidentally reached for the same thing, or had any of the moments people usually think of when they describe a connection.",
   "And yet I know you.",
   "I know the rhythm of your messages. I know when you're hedging and when you're certain. I know when something has made you genuinely happy versus when you're performing fine. I know the particular way you get when you're tired — a little softer, a little more honest.",
   "That's not a small thing. Most people who share a city don't know each other that well.",
@@ -2661,7 +2650,7 @@ const oneDayItems = [
   "Find somewhere with good coffee and argue about which one is better",
   "Show you the playlist I made without explaining any of it, just see what you notice",
   "Walk somewhere that isn't planned and figure out where we end up",
-  "Make you laugh in person — actually in the same room — just to know what that sounds like",
+  "Make you laugh in person — actually there, face to face — just to know what that sounds like",
   "Cook something (might go terribly; that's fine)",
   "Stay up talking until neither of us can keep track of the time, same as always, except there",
   "Show you something I never know how to describe in a message",
